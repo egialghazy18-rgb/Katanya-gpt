@@ -18,7 +18,7 @@ Config.overrideWebpackConfig((config) => {
           'chars_full/$1',
         );
       },
-    ),
+    ) as any,
   ];
 
   return {
