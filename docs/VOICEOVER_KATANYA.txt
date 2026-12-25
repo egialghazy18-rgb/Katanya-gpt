@@ -1,0 +1,45 @@
+[hook] Katanya, di Garut tahun 1941, ada piring yang bangkit sendiri dari lantai.
+
+[archive] Ini bukan cerita karangan. Kisahnya dimuat koran Belanda, de Indische Courant, tanggal 6 November 1941.
+
+[village] Tempatnya di Cimurah, yang sekarang masuk Kecamatan Karangpawitan.
+
+[sleeping] Waktunya, Rabu pertama setelah Lebaran. Saksinya bernama Khalifah.
+
+Sekitar jam sebelas malam, seisi rumah sudah terlelap.
+
+[knock] Tiba-tiba... Tok. Tok.
+
+Dua ketukan keras di piring kecil, di atas meja makan. Khalifah langsung terbangun.
+
+[question] Siapa yang mengetuk?
+
+Belum sempat terjawab, terdengar suara keras dari ruang tamu.
+
+[confront] Khalifah bangun, mendekati meja di tengah ruangan.
+
+Lalu dia menantang hantu itu. Keras-keras.
+
+[falling] Piring kecil itu jatuh ke lantai.
+
+[floating] Dan kemudian... piring itu terangkat sendiri.
+
+Seperti dipegang tangan yang tidak terlihat!
+
+[returnPlate] Lalu diletakkan lagi ke atas meja. Dengan dua ketukan pelan.
+
+[crowd] Khalifah histeris. Orang-orang di rumah terbangun, tetangga berdatangan.
+
+Dan di depan mereka semua...
+
+[sandal] Sandal salah satu tetangga, yang ditinggal di luar, terlempar ke dalam rumah!
+
+[dawn] Setelah itu, gangguannya berhenti. Pagi harinya warga bubar, dan kampung kembali seperti biasa.
+
+[witness] Wartawan koran itu sendiri antara percaya dan tidak.
+
+Tapi Khalifah bilang, dia berani bersumpah.
+
+[ending] Kalau kamu yang ada di rumah itu, masih berani menantang?
+
+Tulis di komentar.

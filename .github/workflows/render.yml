@@ -1,0 +1,74 @@
+name: KATANYA Garut 1941 — Full HD 60 FPS (Full Lighting)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'docs/**'
+      - 'scripts/**'
+      - 'package.json'
+      - 'tsconfig.json'
+      - 'remotion.config.ts'
+      - '.github/workflows/render.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: katanya-garut-1941-render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render-full:
+    name: Preflight, gates, typecheck, and Full render
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      VIDEO: 02_garut_1941
+      REMOTION_LOOK: full
+      NODE_OPTIONS: --max-old-space-size=6144
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Static project preflight
+        run: npm run preflight
+
+      - name: Install pinned project dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: TypeScript check (story + complete kit engine)
+        run: npm run typecheck
+
+      - name: Animated Shorts Kit hard gates
+        run: npm run gates
+
+      - name: Render MP4 — 1080x1920, 60 fps, Full lighting
+        run: npm run render:full
+
+      - name: Upload final MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: KATANYA-Garut-1941-FULLHD-1080x1920-60FPS
+          path: out/KATANYA_Garut_1941_FULLHD_60FPS.mp4
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload diagnostics if render fails
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: KATANYA-build-diagnostics
+          path: |
+            npm-debug.log
+            out/**
+          if-no-files-found: ignore
+          retention-days: 7
