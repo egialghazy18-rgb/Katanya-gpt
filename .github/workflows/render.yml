@@ -25,7 +25,7 @@ jobs:
   render-full:
     name: Preflight, gates, typecheck, and Full render
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 360
     env:
       VIDEO: 02_garut_1941
       REMOTION_LOOK: full
